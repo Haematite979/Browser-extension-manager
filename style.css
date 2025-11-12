@@ -1,0 +1,125 @@
+*{
+     font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+body{
+    background: linear-gradient(180deg, #040918 0%, #091540 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150vh;  
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+.strip{
+    width: 85vw;
+    height: 50px;
+    background: hsl(226, 25%, 17%);
+    position: relative;
+    margin: auto;
+    border-radius: 10px;
+    top: 40px;
+}
+.toggle{
+    position: absolute;
+    background: hsl(225, 23%, 24%);
+    text-align: center;
+    right: 10px;
+    top: 7px;
+    height: 35px;
+    width: 35px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.list-strip{
+    width: 85vw;
+    margin: auto;
+    position: relative;
+    top: 60px;
+    height: 40px;
+    max-height: 50px;
+}
+.list-name{
+    color: hsl(200, 60%, 99%);
+    font-size: 20px;
+    font-weight: 700;
+}
+.list-strip button{
+    background-color: hsl(225, 23%, 24%);
+    border: none;
+    padding: 5px 12px;
+    margin-right: 4px;
+    border-radius: 15px;
+    color: hsl(200, 60%, 99%);
+    font-weight: 500;
+    float: right;
+    display: inline;
+    cursor: pointer;
+}
+.extensions{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 2vw 2vw;
+    position: relative;
+    margin: auto;
+    width: 85vw;
+    height: fit-content;
+    top: 80px;
+}
+.box{
+    background-color: hsl(226, 25%, 17%);
+    width: 27vw;
+    height: 150px;
+    border-radius: 15px;
+    border: 0.1px solid hsl(0, 0%, 78%);
+}
+.logo{
+    position: relative;
+    padding: 1vw;
+    display: inline-block;
+}
+.name{
+    position: relative;
+    display: inline-block;
+    color: hsl(200, 60%, 99%);
+    font-size: 14px;
+    top: -30px;
+    left: 0px;
+}
+.description{
+    position: relative;
+    display: inline-block;
+    color: hsl(200, 60%, 99%);
+    font-size: 12px;
+    max-width: 18vw;
+    left: 73px;
+    top: -40px;
+    font-weight: 400;
+}
+.box button{
+    background-color: hsl(225, 23%, 24%);
+    border: 0.1px solid hsl(0, 0%, 78%);
+    padding: 5px 12px;
+    margin-right: 4px;
+    border-radius: 15px;
+    color: hsl(200, 60%, 99%);
+    font-size: 12px;
+    font-weight: 400;
+    position: relative;
+    top: 20px;
+    right: 225px;
+    cursor: pointer;
+}
+.extensions .box  button:hover, .toggle:hover{
+    border: 2px solid hsl(3, 71%, 56%);
+}
+.list-strip button:active , .list-strip button:hover{
+    color: hsl(227, 75%, 14%);
+    background-color: hsl(3, 77%, 44%);
+}

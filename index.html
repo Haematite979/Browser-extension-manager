@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; position: fixed; bottom: 10px; margin: auto; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <div class="strip"> <img src="assets\images\logo.svg" alt="" height="30px" style="left: 10px; top: 10px;position: relative;">
+     <div class="toggle">
+     <img src="assets\images\icon-sun.svg" alt="" width="20px" style="position: relative; top: 7px;"></div>
+     </div>
+
+  <div class="list-strip">
+
+  <div class="list-name">Extensions List 
+    <button class="inactive">Inactive</button>
+    <button class="active">Active</button>
+    <button id="all">All</button>
+  </div>
+  
+  
+
+  </div>
+
+  <!-- If you plan to use the JSON file to populate the data dynamically, you can delete the content below -->
+
+  <div class="extensions" >
+    <div class="box" id="active">
+    <div class="logo"><img src="/assets/images/logo-devlens.svg" alt="" width="45px"></div>
+    <div class="name">DevLens</div>
+    <div class="description">Quickly inspect page layouts and visualize element boundaries.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="active">
+    <div class="logo"><img src="/assets/images/logo-style-spy.svg" alt="" width="45px"></div>
+    <div class="name">Style Spy</div>
+    <div class="description">Instantly analyze and copy CSS from any webpage element</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="inactive">
+    <div class="logo"><img src="/assets/images/logo-speed-boost.svg" alt="" width="45px"></div>
+    <div class="name">Speed Boost</div>
+    <div class="description">Optimizes browser resource usage to accelerate page loading.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="active">
+    <div class="logo"><img src="/assets/images/logo-json-wizard.svg" alt="" width="45px"></div>
+    <div class="name">JSON Wizard</div>
+    <div class="description">Formats, validates, and prettifies JSON responses in-browser.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="active">
+    <div class="logo"><img src="/assets/images/logo-tab-master-pro.svg" alt="" width="45px"></div>
+    <div class="name">Tab Master Pro</div>
+    <div class="description">Organizes browser tabs into groups and sessions.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="inactive">
+    <div class="logo"><img src="/assets/images/logo-viewport-buddy.svg" alt="" width="45px"></div>
+    <div class="name">Viewport Buddy</div>
+    <div class="description">Simulates various screen resolutions directly within the browser.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="active">
+    <div class="logo"><img src="/assets/images/logo-markup-notes.svg" alt="" width="45px"></div>
+    <div class="name">Markup Notes</div>
+    <div class="description">Enables annotation and notes directly onto webpages for  debugging.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="inactive">
+    <div class="logo"><img src="/assets/images/logo-grid-guides.svg" alt="" width="45px"></div>
+    <div class="name">Grid Guides</div>
+    <div class="description">Overlay customizable grids and alignment guides on any webpage.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="active">
+    <div class="logo"><img src="/assets/images/logo-palette-picker.svg" alt="" width="45px"></div>
+    <div class="name">Palette Picker</div>
+    <div class="description">Instantly extracts color palettes from any webpage.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="active">
+    <div class="logo"><img src="/assets/images/logo-link-checker.svg" alt="" width="45px"></div>
+    <div class="name">Link Checker</div>
+    <div class="description">Quickly verifies the status of all links on a webpage.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="inactive">
+    <div class="logo"><img src="/assets/images/logo-dom-snapshot.svg" alt="" width="45px"></div>
+    <div class="name">DOM Snapshot</div>
+    <div class="description">Captures and saves the current state of the DOM for later analysis.</div>
+    <button>Remove</button>
+    </div>
+
+    <div class="box" id="active">
+    <div class="logo"><img src="/assets/images/logo-console-plus.svg" alt="" width="45px"></div>
+    <div class="name">Console Plus</div>
+    <div class="description">Enhanced developer console with advanced filtering and logging.</div>
+    <button>Remove</button>
+    </div>
+
+
+  </div>
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+
+<script src="script.js"></script>
+</body>
+
+</html> 
